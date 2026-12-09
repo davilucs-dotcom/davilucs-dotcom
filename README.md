@@ -1,4 +1,6 @@
-<div align="center">
+<h1 align="center">Davi Lucas</h1>
+<h3 align="center">Ciência da Computação • Mobile & Web</h3>
+div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,100:4f46e5&height=200&section=header&text=Davi%20Lucas&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Ci%C3%AAncia%20da%20Computa%C3%A7%C3%A3o%20%7C%20Mobile%20%26%20Web&descAlignY=58&descSize=18" />
 </div>
 
