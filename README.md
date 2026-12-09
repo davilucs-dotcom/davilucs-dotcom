@@ -44,6 +44,7 @@
 
 ### Foco Atual
 
-- Desenvolvimento Android nativo em **Java 11** com **XML (Material Design 3)** e persistência local em **SQLite**.
-- Sistemas web com **PHP/MySQL** e automação/lógica em **Python**.
-- Administração de servidores **Linux (Ubuntu Server)**, **Windows Server** e **Active Directory** em laboratório.
+### Foco Atual
+
+- **Mobile Android Nativo (`VetCard`):** desenvolvimento de aplicativo *offline-first* em **Java 11**, **XML (Material Design 3)** e **SQLite puro** (API 24+), com arquitetura em DAOs, controle de vacinação e geração nativa de passaporte em **PDF**.
+- **Web & Backend:** construção de aplicações web com **PHP e MySQL** (rotas, *migrations* SQL e consultas seguras) e sistemas de lógica e gestão em **Python**.
